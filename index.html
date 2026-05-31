@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIREON ADVISORY — Strategic Advisory for Growing Businesses</title>
+  <meta name="description" content="VIREON ADVISORY helps founders and small business teams turn scattered financial, operational, and growth data into focused decisions and practical plans.">
+  <meta name="theme-color" content="#070b12">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <noscript>
+    <style>
+      .intro-overlay { display: none !important; }
+      .main-site { visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- INTRO / ENTRANCE                              -->
+  <!-- ============================================ -->
+  <div class="intro-overlay" id="introOverlay">
+    <div class="intro-content">
+      <h1 class="intro-brand">VIREON ADVISORY</h1>
+      <p class="intro-sub">Strategy, finance, and operations for growing businesses.</p>
+    </div>
+    <button class="intro-skip" id="introSkip" aria-label="Skip intro">Skip</button>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- MAIN SITE                                     -->
+  <!-- ============================================ -->
+  <div class="main-site" id="mainSite">
+
+    <!-- ============================================ -->
+    <!-- NAVIGATION                                   -->
+    <!-- ============================================ -->
+    <nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo">VIREON</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#quiz">Fit Quiz</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Book Consultation</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul class="mobile-links">
+        <li><a href="#services" class="mobile-link">Services</a></li>
+        <li><a href="#results" class="mobile-link">Results</a></li>
+        <li><a href="#process" class="mobile-link">Process</a></li>
+        <li><a href="#pricing" class="mobile-link">Pricing</a></li>
+        <li><a href="#quiz" class="mobile-link">Fit Quiz</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="mobile-cta">Book Consultation</a>
+    </div>
+
+    <main>
+
+      <!-- ============================================ -->
+      <!-- HERO SECTION                                 -->
+      <!-- ============================================ -->
+      <section class="hero" id="hero">
+        <div class="container">
+          <div class="hero-content">
+            <p class="hero-eyebrow">Strategic advisory for growing businesses</p>
+            <h1 class="hero-title">Make Better Business Decisions<br><em>With Clearer Numbers</em></h1>
+            <p class="hero-desc">
+              VIREON ADVISORY helps founders and small business teams turn scattered financial, operational, and growth data into focused decisions, practical plans, and measurable next steps.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="btn-primary">Book a Consultation</a>
+              <a href="#services" class="btn-ghost">Explore Services</a>
+            </div>
+            <div class="hero-trust">
+              <span>30-day strategy roadmap</span>
+              <span>Finance-first planning</span>
+              <span>Founder-friendly reporting</span>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="dashboard-card dashboard-card--main">
+              <div class="dash-header">
+                <span class="dash-dot"></span>
+                <span class="dash-title">Revenue Dashboard</span>
+              </div>
+              <div class="dash-bars">
+                <div class="dash-bar" style="--h:45%"></div>
+                <div class="dash-bar" style="--h:62%"></div>
+                <div class="dash-bar" style="--h:78%"></div>
+                <div class="dash-bar" style="--h:55%"></div>
+                <div class="dash-bar" style="--h:88%"></div>
+                <div class="dash-bar" style="--h:72%"></div>
+                <div class="dash-bar" style="--h:95%"></div>
+              </div>
+            </div>
+            <div class="dashboard-card dashboard-card--kpi">
+              <span class="kpi-label">Net Margin</span>
+              <span class="kpi-value">24.8%</span>
+              <span class="kpi-change kpi-up">+3.2%</span>
+            </div>
+            <div class="dashboard-card dashboard-card--kpi">
+              <span class="kpi-label">Cash Runway</span>
+              <span class="kpi-value">6.2 mo</span>
+              <span class="kpi-change kpi-up">+1.1 mo</span>
+            </div>
+            <div class="dashboard-card dashboard-card--notes">
+              <span class="notes-title">Strategy Notes</span>
+              <p>Focus on retention revenue. Reduce discount dependency. Review Q3 pricing tiers.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- PROBLEM SECTION                              -->
+      <!-- ============================================ -->
+      <section class="section section--dark" id="problem">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">The Problem</p>
+            <h2 class="section-title">Growth Gets Expensive When Decisions Are <em>Unclear</em></h2>
+          </div>
+          <div class="problem-grid">
+            <div class="problem-card reveal">
+              <div class="problem-num">01</div>
+              <h3>Cash flow feels unpredictable</h3>
+              <p>Revenue comes in irregularly, costs pile up quietly, and month-end surprises become normal.</p>
+            </div>
+            <div class="problem-card reveal reveal-delay-1">
+              <div class="problem-num">02</div>
+              <h3>Pricing does not match workload</h3>
+              <p>Some projects pay well but drain capacity. Others feel busy but produce weak margins.</p>
+            </div>
+            <div class="problem-card reveal reveal-delay-2">
+              <div class="problem-num">03</div>
+              <h3>Marketing spend lacks direction</h3>
+              <p>Budget goes to channels that feel active but do not clearly connect to revenue.</p>
+            </div>
+            <div class="problem-card reveal reveal-delay-3">
+              <div class="problem-num">04</div>
+              <h3>Operations depend on guesswork</h3>
+              <p>Decisions are based on feeling instead of clear numbers, patterns, and priorities.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- SERVICES SECTION                             -->
+      <!-- ============================================ -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">Services</p>
+            <h2 class="section-title">Clear Strategy for Businesses Ready to <em>Grow</em></h2>
+          </div>
+          <div class="services-grid">
+            <div class="service-card reveal">
+              <div class="service-number">01</div>
+              <h3>Financial Clarity Audit</h3>
+              <p class="service-desc">A focused review of revenue, costs, margins, cash flow, and pricing structure to find what is helping or hurting growth.</p>
+              <ul class="service-deliverables">
+                <li>Revenue and cost review</li>
+                <li>Margin check</li>
+                <li>Cash flow notes</li>
+                <li>Pricing observations</li>
+                <li>Opportunity summary</li>
+              </ul>
+              <div class="service-meta">
+                <span class="service-for">Best for: Businesses that need a clear diagnosis</span>
+                <span class="service-price">From $1,200</span>
+              </div>
+            </div>
+            <div class="service-card service-card--featured reveal reveal-delay-1">
+              <div class="service-number">02</div>
+              <h3>Growth Strategy Roadmap</h3>
+              <p class="service-desc">A 30-day strategic plan covering positioning, offer structure, sales priorities, and operational focus.</p>
+              <ul class="service-deliverables">
+                <li>Business model review</li>
+                <li>Offer and pricing review</li>
+                <li>30-day action plan</li>
+                <li>KPI dashboard structure</li>
+                <li>Strategy call</li>
+              </ul>
+              <div class="service-meta">
+                <span class="service-for">Best for: Teams preparing for focused growth</span>
+                <span class="service-price">From $2,500</span>
+              </div>
+            </div>
+            <div class="service-card reveal reveal-delay-2">
+              <div class="service-number">03</div>
+              <h3>Operating Systems Advisory</h3>
+              <p class="service-desc">A practical system for tracking weekly numbers, team responsibilities, delivery bottlenecks, and decision-making rhythms.</p>
+              <ul class="service-deliverables">
+                <li>Weekly KPI review</li>
+                <li>Decision support</li>
+                <li>Leadership dashboard</li>
+                <li>Priority planning</li>
+                <li>Operating rhythm setup</li>
+              </ul>
+              <div class="service-meta">
+                <span class="service-for">Best for: Businesses needing ongoing strategic support</span>
+                <span class="service-price">From $4,000/month</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- RESULTS / CASE STUDIES                      -->
+      <!-- ============================================ -->
+      <section class="section section--dark" id="results">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">Results</p>
+            <h2 class="section-title">Projects With a <em>Clear Purpose</em></h2>
+          </div>
+          <div class="results-grid">
+            <div class="result-card reveal">
+              <div class="result-meta">
+                <span class="result-type">Boutique Agency</span>
+              </div>
+              <div class="result-body">
+                <p class="result-problem"><strong>Problem:</strong> Projects were profitable on paper but losing margin through scope creep and unclear delivery tracking.</p>
+                <p class="result-action"><strong>Action:</strong> Reviewed pricing, project stages, delivery handoffs, and weekly reporting.</p>
+              </div>
+              <div class="result-metric">
+                <span class="metric-value">18%</span>
+                <span class="metric-label">Reduced project margin leakage</span>
+              </div>
+            </div>
+            <div class="result-card reveal reveal-delay-1">
+              <div class="result-meta">
+                <span class="result-type">E-commerce Brand</span>
+              </div>
+              <div class="result-body">
+                <p class="result-problem"><strong>Problem:</strong> Inventory buying decisions were creating cash pressure and unpredictable monthly planning.</p>
+                <p class="result-action"><strong>Action:</strong> Built a simple cash planning view and priority system for inventory decisions.</p>
+              </div>
+              <div class="result-metric">
+                <span class="metric-value">Improved</span>
+                <span class="metric-label">Cash planning and reduced overbuying</span>
+              </div>
+            </div>
+            <div class="result-card reveal reveal-delay-2">
+              <div class="result-meta">
+                <span class="result-type">Consulting Founder</span>
+              </div>
+              <div class="result-body">
+                <p class="result-problem"><strong>Problem:</strong> Too many offers, unclear pricing, and inconsistent project value.</p>
+                <p class="result-action"><strong>Action:</strong> Rebuilt the offer structure and created a clearer sales/pricing path.</p>
+              </div>
+              <div class="result-metric">
+                <span class="metric-value">Increased</span>
+                <span class="metric-label">Average project value through better packaging</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- PROCESS SECTION                              -->
+      <!-- ============================================ -->
+      <section class="section" id="process">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">Process</p>
+            <h2 class="section-title">How We <em>Work</em></h2>
+          </div>
+          <div class="process-grid">
+            <div class="process-step reveal">
+              <div class="step-number">1</div>
+              <h3>Diagnose</h3>
+              <p>We review the current numbers, operations, goals, and decision bottlenecks.</p>
+            </div>
+            <div class="process-step reveal reveal-delay-1">
+              <div class="step-number">2</div>
+              <h3>Prioritize</h3>
+              <p>We identify which problems matter now and which can wait.</p>
+            </div>
+            <div class="process-step reveal reveal-delay-2">
+              <div class="step-number">3</div>
+              <h3>Build the Plan</h3>
+              <p>We create a clear roadmap with practical actions, owners, and deadlines.</p>
+            </div>
+            <div class="process-step reveal reveal-delay-3">
+              <div class="step-number">4</div>
+              <h3>Review and Adjust</h3>
+              <p>We track what changes, what works, and what needs to be improved.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- PRICING SECTION                              -->
+      <!-- ============================================ -->
+      <section class="section section--dark" id="pricing">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">Pricing</p>
+            <h2 class="section-title">Engagement <em>Options</em></h2>
+          </div>
+          <div class="pricing-grid">
+            <div class="pricing-card reveal">
+              <h3>Clarity Audit</h3>
+              <p class="pricing-for">Best for businesses that need a clear diagnosis</p>
+              <div class="pricing-amount">From <strong>$1,200</strong></div>
+              <ul class="pricing-includes">
+                <li>Financial review</li>
+                <li>Margin check</li>
+                <li>Cash flow notes</li>
+                <li>Opportunity summary</li>
+                <li>60-minute walkthrough</li>
+              </ul>
+              <a href="#contact" class="btn-ghost btn-full">Book Consultation</a>
+            </div>
+            <div class="pricing-card pricing-card--featured reveal reveal-delay-1">
+              <div class="pricing-popular">Most Popular</div>
+              <h3>Growth Roadmap</h3>
+              <p class="pricing-for">Best for teams preparing for focused growth</p>
+              <div class="pricing-amount">From <strong>$2,500</strong></div>
+              <ul class="pricing-includes">
+                <li>Business model review</li>
+                <li>Offer and pricing review</li>
+                <li>30-day action plan</li>
+                <li>KPI dashboard structure</li>
+                <li>Strategy call</li>
+              </ul>
+              <a href="#contact" class="btn-primary btn-full">Book Consultation</a>
+            </div>
+            <div class="pricing-card reveal reveal-delay-2">
+              <h3>Advisory Partner</h3>
+              <p class="pricing-for">Best for businesses needing ongoing strategic support</p>
+              <div class="pricing-amount">From <strong>$4,000/mo</strong></div>
+              <ul class="pricing-includes">
+                <li>Monthly strategy sessions</li>
+                <li>Weekly KPI review</li>
+                <li>Decision support</li>
+                <li>Leadership dashboard</li>
+                <li>Priority planning</li>
+              </ul>
+              <a href="#contact" class="btn-ghost btn-full">Book Consultation</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- FIT QUIZ SECTION                             -->
+      <!-- ============================================ -->
+      <section class="section" id="quiz">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">Fit Quiz</p>
+            <h2 class="section-title">Find the Right <em>Engagement</em></h2>
+            <p class="section-subtitle">Answer 4 quick questions to see which service fits your current situation.</p>
+          </div>
+          <div class="quiz-container" id="quizContainer">
+            <div class="quiz-question active" data-question="0" role="group" aria-labelledby="q0-label">
+              <p class="quiz-label" id="q0-label">What type of business are you?</p>
+              <div class="quiz-options">
+                <button class="quiz-option" aria-pressed="false" data-value="service">Service business</button>
+                <button class="quiz-option" aria-pressed="false" data-value="agency">Agency</button>
+                <button class="quiz-option" aria-pressed="false" data-value="ecommerce">E-commerce</button>
+                <button class="quiz-option" aria-pressed="false" data-value="saas">SaaS / Startup</button>
+                <button class="quiz-option" aria-pressed="false" data-value="solo">Solo consultant</button>
+              </div>
+            </div>
+            <div class="quiz-question" data-question="1" role="group" aria-labelledby="q1-label">
+              <p class="quiz-label" id="q1-label">What is your biggest current challenge?</p>
+              <div class="quiz-options">
+                <button class="quiz-option" aria-pressed="false" data-value="cashflow">Cash flow</button>
+                <button class="quiz-option" aria-pressed="false" data-value="pricing">Pricing</button>
+                <button class="quiz-option" aria-pressed="false" data-value="growth">Growth direction</button>
+                <button class="quiz-option" aria-pressed="false" data-value="operations">Operations</button>
+                <button class="quiz-option" aria-pressed="false" data-value="reporting">Reporting</button>
+              </div>
+            </div>
+            <div class="quiz-question" data-question="2" role="group" aria-labelledby="q2-label">
+              <p class="quiz-label" id="q2-label">What is your current monthly revenue range?</p>
+              <div class="quiz-options">
+                <button class="quiz-option" aria-pressed="false" data-value="under10">Under $10k</button>
+                <button class="quiz-option" aria-pressed="false" data-value="10to50">$10k–$50k</button>
+                <button class="quiz-option" aria-pressed="false" data-value="50to150">$50k–$150k</button>
+                <button class="quiz-option" aria-pressed="false" data-value="over150">$150k+</button>
+              </div>
+            </div>
+            <div class="quiz-question" data-question="3" role="group" aria-labelledby="q3-label">
+              <p class="quiz-label" id="q3-label">How soon do you need support?</p>
+              <div class="quiz-options">
+                <button class="quiz-option" aria-pressed="false" data-value="now">This month</button>
+                <button class="quiz-option" aria-pressed="false" data-value="soon">1–3 months</button>
+                <button class="quiz-option" aria-pressed="false" data-value="later">Later / exploring</button>
+              </div>
+            </div>
+            <div class="quiz-result" id="quizResult" role="status" aria-live="polite">
+              <div class="result-card">
+                <p class="result-label">Recommended for you</p>
+                <h3 class="result-title" id="resultTitle"></h3>
+                <p class="result-desc" id="resultDesc"></p>
+                <a href="#contact" class="btn-primary result-cta">Book a Consultation</a>
+                <button class="quiz-reset" id="quizReset">Retake Quiz</button>
+              </div>
+            </div>
+            <div class="quiz-progress" id="quizProgress">
+              <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+              <span class="progress-text" id="progressText">Question 1 of 4</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- TESTIMONIALS SECTION                         -->
+      <!-- ============================================ -->
+      <section class="section section--dark" id="testimonials">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">What Clients Say</p>
+            <h2 class="section-title">Honest <em>Feedback</em></h2>
+          </div>
+          <div class="testimonials-grid">
+            <div class="testimonial-card reveal">
+              <blockquote>"The biggest value was clarity. We finally knew which numbers mattered each week."</blockquote>
+              <cite><strong>Operations Director</strong> — Service Business</cite>
+            </div>
+            <div class="testimonial-card reveal reveal-delay-1">
+              <blockquote>"The roadmap helped us stop chasing every idea and focus on the actions that affected revenue."</blockquote>
+              <cite><strong>Founder</strong> — Boutique Agency</cite>
+            </div>
+            <div class="testimonial-card reveal reveal-delay-2">
+              <blockquote>"The advisory process gave our leadership team a simple rhythm for decisions."</blockquote>
+              <cite><strong>Managing Partner</strong> — Consulting Firm</cite>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- FAQ SECTION                                  -->
+      <!-- ============================================ -->
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-label">FAQ</p>
+            <h2 class="section-title">Common <em>Questions</em></h2>
+          </div>
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq-a1">
+                <span>Is this for early-stage businesses?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-a1" role="region">
+                <p>Yes. Most of our clients are between $10k–$150k monthly revenue. If you are making money but feel unclear about where it is going, this is for you.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq-a2">
+                <span>Do you replace our accountant or CFO?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-a2" role="region">
+                <p>No. We work alongside your existing finance support. We focus on strategy, clarity, and decision-making, not bookkeeping or tax compliance.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq-a3">
+                <span>How long does an audit take?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-a3" role="region">
+                <p>Most clarity audits are delivered within 5–7 business days after we receive your financial data. The walkthrough call is scheduled after delivery.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq-a4">
+                <span>Do you work with remote teams?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-a4" role="region">
+                <p>Yes. We work entirely async-friendly. Calls are scheduled around your time zone, and all deliverables are shared digitally.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq-a5">
+                <span>Can this be used before hiring a full-time finance lead?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-a5" role="region">
+                <p>Absolutely. Many clients use our advisory process to build the systems and clarity they need before making a full-time hire.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq-a6">
+                <span>What happens after the first consultation?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" id="faq-a6" role="region">
+                <p>You receive a summary of our discussion, a recommended engagement option, and a clear next step. There is no pressure to commit immediately.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================ -->
+      <!-- CONTACT / CONSULTATION FORM                  -->
+      <!-- ============================================ -->
+      <section class="section section--dark" id="contact">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-info">
+              <p class="section-label">Contact</p>
+              <h2>Book a <em>Consultation</em></h2>
+              <p class="contact-desc">
+                Tell us about your business and current challenges. We will respond within one business day with next steps.
+              </p>
+              <div class="contact-detail">
+                <span class="detail-label">Email</span>
+                <a href="mailto:hello@vireonadvisory.com">hello@vireonadvisory.com</a>
+              </div>
+              <div class="contact-detail">
+                <span class="detail-label">Response time</span>
+                <span>Within 1 business day</span>
+              </div>
+            </div>
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName">Name</label>
+                  <input type="text" id="contactName" name="name" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label for="contactEmail">Email</label>
+                  <input type="email" id="contactEmail" name="email" placeholder="you@company.com" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactCompany">Company</label>
+                  <input type="text" id="contactCompany" name="company" placeholder="Company name" />
+                </div>
+                <div class="form-group">
+                  <label for="contactRevenue">Monthly Revenue</label>
+                  <select id="contactRevenue" name="revenue">
+                    <option value="">Select range</option>
+                    <option value="under10">Under $10k</option>
+                    <option value="10to50">$10k–$50k</option>
+                    <option value="50to150">$50k–$150k</option>
+                    <option value="over150">$150k+</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="contactChallenge">Main Challenge</label>
+                <select id="contactChallenge" name="challenge" required>
+                  <option value="">Select one</option>
+                  <option value="cashflow">Cash flow clarity</option>
+                  <option value="pricing">Pricing structure</option>
+                  <option value="growth">Growth direction</option>
+                  <option value="operations">Operations / systems</option>
+                  <option value="reporting">Reporting / dashboards</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us about your business and what you need help with..." required></textarea>
+              </div>
+              <button type="submit" class="btn-primary btn-full">Send Inquiry</button>
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ============================================ -->
+    <!-- FOOTER                                       -->
+    <!-- ============================================ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand">
+            <a href="#hero" class="footer-logo">VIREON</a>
+            <p>Clear strategy for businesses ready to grow with discipline.</p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-col">
+              <h4>Navigate</h4>
+              <a href="#services">Services</a>
+              <a href="#results">Results</a>
+              <a href="#process">Process</a>
+              <a href="#pricing">Pricing</a>
+            </div>
+            <div class="footer-col">
+              <h4>Engage</h4>
+              <a href="#quiz">Fit Quiz</a>
+              <a href="#contact">Contact</a>
+              <a href="#faq">FAQ</a>
+            </div>
+            <div class="footer-col footer-col--social">
+              <h4>Connect</h4>
+              <a href="#" class="footer-link-soon" data-soon="linkedin">LinkedIn</a>
+              <a href="#" class="footer-link-soon" data-soon="twitter">Twitter</a>
+              <a href="#" class="footer-link-soon" data-soon="newsletter">Newsletter</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 VIREON ADVISORY. All rights reserved.</span>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /.main-site -->
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
